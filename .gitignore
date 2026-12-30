@@ -361,3 +361,8 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+/Simple Password Management Project.slnx
+/.gitattributes
+/Simple Password Management Project/Simple Password Management Project.vcxproj.filters
+/Simple Password Management Project/Simple Password Management Project.vcxproj
+/.gitignore
