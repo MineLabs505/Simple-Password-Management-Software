@@ -1,0 +1,15 @@
+{
+  "name": "ml-password-manager",
+  "version": "1.0",
+  "dependencies": [
+    {
+      "name": "qtbase",
+      "default-features": false,
+      "features": [ "widgets", "gui" ]
+    },
+    "cryptopp",
+    "argon2",
+    "boost-uuid",
+    "nlohmann-json"
+  ]
+}
