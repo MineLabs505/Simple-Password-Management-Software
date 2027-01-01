@@ -12,6 +12,7 @@ _An insecure way to store your passwords_
 - [Installation - Linux](#installation---linux)
 - [Installation - Windows](#installation---windows)
 - [Questions and wrapping up](#questions-and-wrapping-up)
+- [License](#license)
 
 ---
 
@@ -195,3 +196,7 @@ Features, complaints, threats, suggestions, etc? Email me with any inquiries: <m
 
 This project was created by one person - myself - as a fun side project! While useful and fun, I have no plans to continue its development by adding new features or fixing any bugs.
 Feel free to modify the source code or customize it yourself. Just make sure to give proper credit where it's due!
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
