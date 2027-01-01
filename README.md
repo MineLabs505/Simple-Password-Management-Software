@@ -18,7 +18,7 @@ _An insecure way to store your passwords_
 
 ## About
 
-A simple password management software made in **C++** I created as a fun project to teach myself more about C++. Uses **argon2** key derivation with a salt to securely encrypt all of your passwords
+A simple password management software made in **C++** I created as a fun project to teach myself more about C++. Uses **argon2** key derivation on a master password combined with a salt to securely encrypt all of your passwords
 using **AES256** encryption when writing to disk. Runs a GUI using **qt6**, supports CRUD operations as well as a search functionality.
 
 On first launch, you'll set a master password for a database.bin file. **There is no way to recover the master password if you lose it!** Database files are stored in the same directory as the
